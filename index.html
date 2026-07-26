@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Para Magalí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="theme-toggle" aria-label="Cambiar tema">Modo día</button>
+<div id="thread"><div id="thread-fill"></div></div>
+
+<section id="portada">
+  <div class="sigil">✦</div>
+  <h1>Magalí<span>edición íntima</span></h1>
+  <div class="subtitle">solo para vos</div>
+  <div class="scroll-hint">deslizá ↓</div>
+</section>
+
+<section class="reveal">
+  <p class="poem">
+    Hay cosas que no se dicen en voz alta.<br>
+    Se encienden cuando estás cerca.<br>
+    Como si el mundo tuviera un modo secreto<br>
+    que solo vos sabés abrir.
+  </p>
+  <p class="poem" style="margin-top:2rem;">
+    Esta página es eso: un rincón que existe<br>
+    porque vos lo tocaste.<br>
+    Una vibración que no aparece en buscadores.<br>
+    Un lugar que no se encuentra si no es <em>con vos</em>.
+  </p>
+</section>
+
+<!-- Lo que suena -->
+<section class="reveal">
+  <div class="eyebrow">✦ Lo que suena</div>
+  <h2 class="section-title">Playlist</h2>
+  <a class="btn" href="#" target="_blank" rel="noopener">Escuchar</a>
+  <p class="caption">La música que te piensa.</p>
+</section>
+
+<!-- Lo que queda en silencio -->
+<section class="reveal">
+  <div class="eyebrow">✦ Lo que queda en silencio</div>
+  <h2 class="section-title">Texto oculto</h2>
+  <button class="btn" id="hidden-toggle">Revelar</button>
+  <p class="caption">Palabras que no necesitan escenario.</p>
+  <div class="hidden-panel" id="hidden-text">
+    <p>Acá va el texto que solo ella puede leer — reemplazá este párrafo por lo que quieras decirle.</p>
+  </div>
+</section>
+
+<!-- Lo que vibra -->
+<section class="reveal">
+  <div class="eyebrow">✦ Lo que vibra</div>
+  <h2 class="section-title">Audio</h2>
+  <p class="caption">Un fragmento de mí, sin ruido alrededor.</p>
+  <audio controls>
+    <source src="media/audio.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+</section>
+
+<!-- Lo que mirás sin que te mire -->
+<section class="reveal">
+  <div class="eyebrow">✦ Lo que mirás sin que te mire</div>
+  <h2 class="section-title">Foto simbólica</h2>
+  <p class="caption">Un instante que no se repite.</p>
+  <div class="frame">
+    <img src="media/foto.jpg" alt="Foto simbólica" onerror="this.parentElement.outerHTML='&lt;div class=&quot;placeholder&quot;&gt;Reemplazá media/foto.jpg por tu imagen&lt;/div&gt;'">
+  </div>
+</section>
+
+<!-- Lo que vuelve -->
+<section class="reveal">
+  <div class="eyebrow">✦ Lo que vuelve</div>
+  <h2 class="section-title">Video</h2>
+  <p class="caption">Un gesto que se queda un poco más.</p>
+  <div class="frame">
+    <video controls playsinline>
+      <source src="media/video.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<!-- Galería -->
+<section class="reveal">
+  <div class="eyebrow">✦ Lo que guardo</div>
+  <h2 class="section-title">Galería</h2>
+  <p class="caption">Sus mejores momentos, uno a la vez.</p>
+
+  <div class="carousel" id="carousel">
+    <div class="carousel-track" id="carousel-track">
+      <img src="media/galeria-1.jpg" alt="Foto 1" onerror="this.src='';this.alt='Reemplazá media/galeria-1.jpg'">
+      <img src="media/galeria-2.jpg" alt="Foto 2" onerror="this.src='';this.alt='Reemplazá media/galeria-2.jpg'">
+      <img src="media/galeria-3.jpg" alt="Foto 3" onerror="this.src='';this.alt='Reemplazá media/galeria-3.jpg'">
+    </div>
+  </div>
+  <div class="carousel-nav">
+    <button class="carousel-arrow" id="carousel-prev" aria-label="Foto anterior">←</button>
+    <div class="carousel-dots" id="carousel-dots"></div>
+    <button class="carousel-arrow" id="carousel-next" aria-label="Foto siguiente">→</button>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="reveal">
+  <div class="eyebrow">✦ Cuando lo necesites</div>
+  <h2 class="section-title">Contactame</h2>
+  <a class="btn" href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener">Escribime</a>
+  <p class="caption">Cuando quieras, no hace falta un motivo.</p>
+</section>
+
+<hr class="divider">
+
+<!-- Cierre -->
+<section id="cierre" class="reveal">
+  <p>Si llegaste hasta acá,<br>ya sabés que esto no es una página.</p>
+  <div class="sigil">✦</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
